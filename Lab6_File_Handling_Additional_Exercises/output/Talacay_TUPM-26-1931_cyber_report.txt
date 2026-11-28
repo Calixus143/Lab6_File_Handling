@@ -1,0 +1,21 @@
+CYBERSECURITY INCIDENT REPORT
+========================================
+
+Target Year: 2016
+Total Records: 3000
+Incidents in Target Year: 285
+
+Attack Type Counts
+DDoS: 53
+Man-in-the-Middle: 47
+SQL Injection: 47
+Phishing: 55
+Malware: 41
+Ransomware: 42
+
+Total Financial Loss: 13947.26
+Average Financial Loss: 48.94
+
+JSON File: Talacay_TUPM-26-1931_cyber_top5.json
+Filtered CSV: Talacay_TUPM-26-1931_cyber_filtered.csv
+Backup File: Talacay_TUPM-26-1931_cyber_top5.json
