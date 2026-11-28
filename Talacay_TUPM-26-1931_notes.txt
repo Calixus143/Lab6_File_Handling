@@ -1,0 +1,5 @@
+Student: Talacay
+Student ID: TUPM-26-1931
+Seed digit: 1
+ID sum: 22
+Verification value: 155
